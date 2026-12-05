@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Automation Groups Operations" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Summary process story for Automation Groups International (automationgroups.org), linking to detailed stories for decentralized cell governance, component stewardship and AI attestation, and sliding-scale member licensing.</description>
+    <activity id="a2k5m" actors="CellOrganizer BoardSteward" detail="story/CellFormationAndGovernance">
+        <action>charters decentralized local and domain cells and coordinates cell governance</action>
+    </activity>
+    <activity id="a6p8r" actors="Contributor CodeAttestor BoardSteward" detail="story/ComponentStewardshipAndAttestation">
+        <action>proposes, attests, and publishes open-source ERP components</action>
+    </activity>
+    <activity id="a9v3t" actors="SmallBusinessMember CellOrganizer DonorSponsor" detail="story/MemberLicensingAndSupport">
+        <action>onboards small-business members, evaluates sliding-scale licensing, and matches support</action>
+    </activity>
+</process-story>

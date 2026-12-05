@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<requirements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Core platform, licensing, attestation, and community portal integration requirements and ideas for the agi component.</description>
+    <requirement id="r3m7k">
+        <text>Reuse Mantle Universal Data Model (mantle.*) entities (Party, PartyRole, PartyRelationship, Agreement, WorkEffort), enumerations, and services before introducing component-specific entities.</text>
+        <link type="requires" ref="story/CellFormationAndGovernance#a3c7w"/>
+        <link type="requires" ref="story/MemberLicensingAndSupport#a4d8e"/>
+        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a8q5p"/>
+    </requirement>
+    <requirement id="r6v4p">
+        <text>Evaluate member annual revenue thresholds to grant free altruistic licenses below threshold and sliding-scale cooperative agreements above threshold.</text>
+        <link type="requires" ref="story/MemberLicensingAndSupport#a1b5c"/>
+        <link type="requires" ref="story/MemberLicensingAndSupport#a4d8e"/>
+        <link type="requires" ref="story/MemberLicensingAndSupport#a7g3h"/>
+    </requirement>
+    <requirement id="r9x2n">
+        <text>Record independent multi-model AI code attestation verdicts (model identifiers, commit/artifact digest, security/license findings, verdict status) prior to component release publication.</text>
+        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a8q5p"/>
+        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a3s7r"/>
+    </requirement>
+    <requirement id="r5t8d">
+        <text>Integrate with mr-pass Forum, Smithy, Shop, and Blog boundaries for public component proposals, release announcements, and member support matching without duplicating portal entities.</text>
+        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a2m4n"/>
+        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a6u9t"/>
+        <link type="requires" ref="story/MemberLicensingAndSupport#a5j9k"/>
+    </requirement>
+    <idea id="i2b5q" status="open">
+        <text>Publish an automated monthly digest of active cell charters, bounties, and attested releases to the mr-pass Blog.</text>
+    </idea>
+    <idea id="i7h4w" status="open">
+        <text>Provide localized chart-of-accounts and tax-rule starter packs for developing-economy small-business members.</text>
+    </idea>
+</requirements>

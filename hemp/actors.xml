@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Actors participating in Automation Groups International (automationgroups.org) cooperative governance, decentralized cells, ERP stewardship, AI code attestation, and member licensing.</description>
+    <actor name="Board Steward" nature="person">
+        <description>Cooperative steward who charters cells, oversees governance, approves component stewardship, and manages sponsorship allocations.</description>
+    </actor>
+    <actor name="Cell Organizer" nature="person">
+        <description>Coordinates a decentralized local or domain cell, facilitates meetings, onboards members, and stewards local ERP initiatives.</description>
+    </actor>
+    <actor name="Contributor" nature="person">
+        <description>Developer, analyst, or documenter who builds and maintains Moqui and Apache OFBiz open-source ERP components.</description>
+    </actor>
+    <actor name="Small Business Member" nature="organization">
+        <description>Small business or cooperative enterprise adopting open-source ERP under sliding-scale or free threshold licensing.</description>
+    </actor>
+    <actor name="Code Attestor" nature="person">
+        <description>Independent reviewer who runs multi-model AI code attestation checks and records signed attestation verdicts.</description>
+    </actor>
+    <actor name="Community Member" nature="person">
+        <description>Public participant collaborating in mr-pass Forum discussions, Smithy proposals, Shop listings, and Blog updates.</description>
+    </actor>
+    <actor name="Donor Sponsor" nature="organization">
+        <description>Patron or institutional sponsor funding developing-economy ERP adoption, cell bounties, and cooperative infrastructure.</description>
+    </actor>
+</actors>

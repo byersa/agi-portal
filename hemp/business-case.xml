@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<business-case title="Automation Groups International" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Business case for Automation Groups International (automationgroups.org): decentralized cooperative cells, small-business and developing-economy ERP adoption, sliding-scale altruistic licensing, and independent multi-model AI code attestation.</description>
+    <narrative title="Mission">Empower small businesses and developing economies through decentralized local and domain cooperative cells building and adopting open-source Moqui and Apache OFBiz ERP solutions.</narrative>
+    <narrative title="Vision">A sustainable, transparent open-source cooperative where software is free below revenue thresholds, supported by sliding-scale memberships, public community collaboration, and independent multi-model AI code attestation.</narrative>
+    <objective id="o3k6m" priority="high">
+        <text>Grow decentralized local and domain cells with transparent cooperative governance.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a2k5m"/>
+        <objective id="o7p2r" priority="high">
+            <text>Enable organizers and stewards to charter cells, hold recurring meetings, and coordinate bounties.</text>
+            <link type="objective" ref="story/CellFormationAndGovernance#a3c7w"/>
+            <link type="objective" ref="story/CellFormationAndGovernance#a5f2y"/>
+            <link type="objective" ref="story/CellFormationAndGovernance#a7h9b"/>
+        </objective>
+    </objective>
+    <objective id="o4w8x" priority="high">
+        <text>Accelerate small-business and developing-economy ERP adoption via sustainable sliding-scale licensing.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a9v3t"/>
+        <objective id="o9n5v" priority="high">
+            <text>Provide free altruistic licensing below revenue thresholds and fair sliding-scale agreements above them.</text>
+            <link type="objective" ref="story/MemberLicensingAndSupport#a1b5c"/>
+            <link type="objective" ref="story/MemberLicensingAndSupport#a4d8e"/>
+            <link type="objective" ref="story/MemberLicensingAndSupport#a7g3h"/>
+            <link type="objective" ref="story/MemberLicensingAndSupport#a5j9k"/>
+        </objective>
+        <objective id="o2d9f" priority="medium">
+            <text>Channel donor sponsorships toward developing-economy ERP deployments and cell bounties.</text>
+            <link type="objective" ref="story/MemberLicensingAndSupport#a8m2n"/>
+        </objective>
+    </objective>
+    <objective id="o6c2q" priority="high">
+        <text>Deliver trustworthy open-source ERP components backed by independent multi-model AI code attestation.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a6p8r"/>
+        <objective id="o8t4b" priority="high">
+            <text>Record verifiable multi-model attestation verdicts before publishing components to Smithy and the Forum.</text>
+            <link type="objective" ref="story/ComponentStewardshipAndAttestation#a8q5p"/>
+            <link type="objective" ref="story/ComponentStewardshipAndAttestation#a3s7r"/>
+            <link type="objective" ref="story/ComponentStewardshipAndAttestation#a6u9t"/>
+        </objective>
+    </objective>
+</business-case>

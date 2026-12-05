@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Component Stewardship and Attestation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Detailed process story for proposing, independently attesting with multi-model AI checks, and publishing open-source Moqui and Apache OFBiz components.</description>
+    <activity id="a2m4n" actors="Contributor">
+        <action>records a new open-source Moqui or Apache OFBiz component proposal in Smithy</action>
+    </activity>
+    <activity id="a8q5p" actors="CodeAttestor">
+        <condition>When a component release or patch set is ready</condition>
+        <action>runs independent multi-model AI code attestation checks and records attestation verdicts</action>
+    </activity>
+    <activity id="a3s7r" actors="BoardSteward CodeAttestor">
+        <action>reviews attestation verdicts, license compliance, and security findings</action>
+    </activity>
+    <alternate after="a3s7r">
+        <activity id="a9w2x" actors="Contributor">
+            <condition>If attestation finds blocking defects or license gaps</condition>
+            <action>records remediation changes and requests a follow-up attestation</action>
+        </activity>
+    </alternate>
+    <activity id="a6u9t" actors="Contributor">
+        <action>publishes the attested component release to the Smithy catalog and Forum announcement</action>
+    </activity>
+</process-story>
