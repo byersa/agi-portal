@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Sandbox Evaluation and Export" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Detailed process story for requesting a time-bounded mr-moqui evaluation sandbox, prototyping workflows, exporting portable artifacts, deploying to self-hosted or partner infrastructure, approving extensions, and archiving expired sandboxes.</description>
+    <activity id="a2b4c" actors="Client">
+        <action>requests a time-bounded mr-moqui evaluation sandbox and records initial business goals</action>
+    </activity>
+    <activity id="a2d6e" actors="Client BusinessAnalyst SystemIntegrator">
+        <action>models workflows and tests prototype screens and data in the evaluation sandbox</action>
+    </activity>
+    <activity id="a2f8g" actors="Client">
+        <action>exports the completed component artifacts and configuration package before the evaluation window closes</action>
+    </activity>
+    <alternate after="a2f8g">
+        <activity id="a2k3m" actors="BoardSteward HostingProvider">
+            <condition>If the client requires additional evaluation time for an active pilot</condition>
+            <action>approves a documented evaluation sandbox extension</action>
+        </activity>
+    </alternate>
+    <activity id="a2h1j" actors="Client HostingProvider">
+        <action>deploys the exported package onto self-hosted infrastructure or provisions production hosting with a hosting partner</action>
+    </activity>
+    <period name="daily">
+        <activity id="a2n5p" actors="HostingProvider">
+            <action>checks expired evaluation sandboxes and archives unclaimed environments after notifying the client</action>
+        </activity>
+    </period>
+</process-story>

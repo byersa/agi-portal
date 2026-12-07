@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data-concept title="Agreement and Sandbox" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Data statements for time-bounded evaluation sandboxes, hosting partner data-privacy commitments, integrator revenue-share agreements, and sponsor grants mapped onto Mantle UDM.</description>
+    <statement id="ds35n">
+        <text>Evaluation Sandbox Instance is a Mantle WorkEffort (mantle.work.effort.WorkEffort) associated with a Client Party via WorkEffortParty, recording business goals, expiration window, extension approvals, export status, and archival state.</text>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2b4c"/>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2d6e"/>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2f8g"/>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2k3m"/>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2n5p"/>
+    </statement>
+    <statement id="da57q">
+        <text>Evaluation Sandbox Terms, Hosting Partner Data-Privacy Commitments, Integrator Revenue-Share Agreements, and Sponsor Adoption Grants are Mantle Agreement and AgreementTerm records (mantle.party.agreement.Agreement, AgreementTerm) binding Client, HostingProvider, SystemIntegrator, Sponsor, and AGI.</text>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2b4c"/>
+        <link type="designs" ref="story/SandboxEvaluationAndExport#a2h1j"/>
+        <link type="designs" ref="story/IntegratorCommunityAndAttestation#a4k4m"/>
+        <link type="designs" ref="story/TrainingAndSponsorPrograms#a5f1g"/>
+    </statement>
+</data-concept>

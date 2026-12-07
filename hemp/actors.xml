@@ -1,26 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <actors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
-    <description>Actors participating in Automation Groups International (automationgroups.org) cooperative governance, decentralized cells, ERP stewardship, AI code attestation, and member licensing.</description>
-    <actor name="Board Steward" nature="person">
-        <description>Cooperative steward who charters cells, oversees governance, approves component stewardship, and manages sponsorship allocations.</description>
+    <description>Human and organizational actors participating in Automation Groups International (automationgroups.org) discovery, sandbox evaluation, client-integrator delivery, developer community, multi-model attestation, training, and cooperative stewardship.</description>
+    <actor name="Visitor" nature="person">
+        <description>Prospective user, developer, or organization exploring AGI's mission, educational materials, and offerings before registering.</description>
     </actor>
-    <actor name="Cell Organizer" nature="person">
-        <description>Coordinates a decentralized local or domain cell, facilitates meetings, onboards members, and stewards local ERP initiatives.</description>
+    <actor name="Client" nature="organization">
+        <description>Business owner or organizational decision-maker evaluating, funding, and adopting an mr-moqui solution.</description>
     </actor>
-    <actor name="Contributor" nature="person">
-        <description>Developer, analyst, or documenter who builds and maintains Moqui and Apache OFBiz open-source ERP components.</description>
+    <actor name="Client User" nature="person">
+        <description>Day-to-day operational staff at a client organization using the implemented mr-moqui application.</description>
     </actor>
-    <actor name="Small Business Member" nature="organization">
-        <description>Small business or cooperative enterprise adopting open-source ERP under sliding-scale or free threshold licensing.</description>
+    <actor name="Business Analyst" nature="person">
+        <description>Practitioner who works with client stakeholders to capture real-world workflows, validate requirements, and verify alignment with HEMP process stories.</description>
+    </actor>
+    <actor name="System Integrator" nature="person">
+        <description>Technical practitioner or firm using mr-moqui, AI tooling, and AGI resources to design, customize, secure, deploy, and support client solutions.</description>
     </actor>
     <actor name="Code Attestor" nature="person">
-        <description>Independent reviewer who runs multi-model AI code attestation checks and records signed attestation verdicts.</description>
+        <description>Independent reviewer or multi-model audit contributor verifying shared components against security, privacy, and maintainability standards.</description>
     </actor>
-    <actor name="Community Member" nature="person">
-        <description>Public participant collaborating in mr-pass Forum discussions, Smithy proposals, Shop listings, and Blog updates.</description>
+    <actor name="Hosting Provider" nature="organization">
+        <description>External infrastructure partner offering mr-moqui and private or local LLM hosting with contractual client data-privacy guarantees.</description>
     </actor>
-    <actor name="Donor Sponsor" nature="organization">
-        <description>Patron or institutional sponsor funding developing-economy ERP adoption, cell bounties, and cooperative infrastructure.</description>
+    <actor name="Trainer" nature="person">
+        <description>Educator or economic-development partner creating and delivering introductory and expert training programs.</description>
+    </actor>
+    <actor name="Sponsor" nature="organization">
+        <description>Civic agency, nonprofit, or aligned organization funding workforce training, local business modernization, or AGI operations.</description>
+    </actor>
+    <actor name="Board Steward" nature="person">
+        <description>Cooperative governance representative overseeing charter compliance, partner and attestation standards, and treasury stewardship.</description>
     </actor>
 </actors>

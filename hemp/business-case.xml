@@ -1,42 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <business-case title="Automation Groups International" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
-    <description>Business case for Automation Groups International (automationgroups.org): decentralized cooperative cells, small-business and developing-economy ERP adoption, sliding-scale altruistic licensing, and independent multi-model AI code attestation.</description>
-    <narrative title="Mission">Empower small businesses and developing economies through decentralized local and domain cooperative cells building and adopting open-source Moqui and Apache OFBiz ERP solutions.</narrative>
-    <narrative title="Vision">A sustainable, transparent open-source cooperative where software is free below revenue thresholds, supported by sliding-scale memberships, public community collaboration, and independent multi-model AI code attestation.</narrative>
-    <objective id="o3k6m" priority="high">
-        <text>Grow decentralized local and domain cells with transparent cooperative governance.</text>
+    <description>Business case for Automation Groups International (automationgroups.org): "Big Tech for Everyman" — practical independence, local control, and a sustainable cooperative ecosystem around mr-moqui and Apache OFBiz.</description>
+    <narrative title="Problem">Open-source ERP platforms—specifically Moqui Framework and Apache OFBiz—deliver enterprise-grade capabilities comparable to proprietary suites costing hundreds of thousands of dollars. Despite zero software license cost, widespread adoption among small businesses and developing economies has been held back by a steep learning curve, high implementation friction, and buyer hesitation over committing funds without confidence in long-term, competitive support. Without a sustainable marketing, training, and ecosystem layer, these platforms remain under-adopted and under-resourced relative to their technical value.</narrative>
+    <narrative title="Mission">Automation Groups International (AGI, automationgroups.org) builds and stewards a non-profit, open-source cooperative ecosystem around mr-moqui and Apache OFBiz. AGI connects prospective adopters, independent system integrators, educators, hosting providers, and sponsors so organizations can adopt transparent, maintainable ERP software without vendor lock-in.</narrative>
+    <narrative title="Vision">Big Tech for Everyman: AI-assisted development in mr-moqui removes boilerplate coding drudgery and lowers the technical barrier to entry, freeing human system integrators to focus on creative solution architecture, real-world workflow alignment, staff onboarding, data sovereignty and security, and accountability. Unlike opaque AI-generated code, mr-moqui builds on modular, battle-tested ERP foundations that remain inspectable and maintainable over decades. By pairing accessible technical-college-level training, independent multi-model code attestation, vetted hosting partners, and a competitive network of integrators, AGI turns ERP integration into a thriving, accessible skilled trade—creating practical independence, local control, and a self-reinforcing cycle of business adoption and sustainable ecosystem funding.</narrative>
+    <objective id="o1k4m" priority="high">
+        <text>Communicate the AGI and mr-moqui value proposition, "Big Tech for Everyman" positioning, and transparent open-architecture benefits to prospective clients, integrators, educators, and sponsors.</text>
         <link type="objective" ref="story/AutomationGroupsOperations#a2k5m"/>
-        <objective id="o7p2r" priority="high">
-            <text>Enable organizers and stewards to charter cells, hold recurring meetings, and coordinate bounties.</text>
-            <link type="objective" ref="story/CellFormationAndGovernance#a3c7w"/>
-            <link type="objective" ref="story/CellFormationAndGovernance#a5f2y"/>
-            <link type="objective" ref="story/CellFormationAndGovernance#a7h9b"/>
-        </objective>
+        <link type="objective" ref="story/VisitorDiscoveryAndRegistration#a1b3c"/>
+        <link type="objective" ref="story/VisitorDiscoveryAndRegistration#a1d5e"/>
+        <link type="objective" ref="story/VisitorDiscoveryAndRegistration#a1f7g"/>
     </objective>
-    <objective id="o4w8x" priority="high">
-        <text>Accelerate small-business and developing-economy ERP adoption via sustainable sliding-scale licensing.</text>
-        <link type="objective" ref="story/AutomationGroupsOperations#a9v3t"/>
-        <objective id="o9n5v" priority="high">
-            <text>Provide free altruistic licensing below revenue thresholds and fair sliding-scale agreements above them.</text>
-            <link type="objective" ref="story/MemberLicensingAndSupport#a1b5c"/>
-            <link type="objective" ref="story/MemberLicensingAndSupport#a4d8e"/>
-            <link type="objective" ref="story/MemberLicensingAndSupport#a7g3h"/>
-            <link type="objective" ref="story/MemberLicensingAndSupport#a5j9k"/>
-        </objective>
-        <objective id="o2d9f" priority="medium">
-            <text>Channel donor sponsorships toward developing-economy ERP deployments and cell bounties.</text>
-            <link type="objective" ref="story/MemberLicensingAndSupport#a8m2n"/>
-        </objective>
+    <objective id="o2p7r" priority="high">
+        <text>Deliver tiered introductory and advanced practitioner and user training enabling both technical-college-level newcomers and experienced developers to build and support mr-moqui solutions.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a9y2z"/>
+        <link type="objective" ref="story/TrainingAndSponsorPrograms#a5b6c"/>
+        <link type="objective" ref="story/TrainingAndSponsorPrograms#a5d8e"/>
     </objective>
-    <objective id="o6c2q" priority="high">
-        <text>Deliver trustworthy open-source ERP components backed by independent multi-model AI code attestation.</text>
-        <link type="objective" ref="story/AutomationGroupsOperations#a6p8r"/>
-        <objective id="o8t4b" priority="high">
-            <text>Record verifiable multi-model attestation verdicts before publishing components to Smithy and the Forum.</text>
-            <link type="objective" ref="story/ComponentStewardshipAndAttestation#a8q5p"/>
-            <link type="objective" ref="story/ComponentStewardshipAndAttestation#a3s7r"/>
-            <link type="objective" ref="story/ComponentStewardshipAndAttestation#a6u9t"/>
-        </objective>
+    <objective id="o3t9v" priority="high">
+        <text>Operate a guided, time-bounded evaluation sandbox where prospective clients prototype real business solutions and export their work cleanly to self-hosted or partner infrastructure.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a4n8p"/>
+        <link type="objective" ref="story/SandboxEvaluationAndExport#a2b4c"/>
+        <link type="objective" ref="story/SandboxEvaluationAndExport#a2d6e"/>
+        <link type="objective" ref="story/SandboxEvaluationAndExport#a2f8g"/>
+        <link type="objective" ref="story/SandboxEvaluationAndExport#a2h1j"/>
+    </objective>
+    <objective id="o4w2x" priority="high">
+        <text>Connect clients with accountable system integrators and business analysts through transparent project briefs, competitive proposals, joint vertical initiatives, and verified client feedback.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a6r3t"/>
+        <link type="objective" ref="story/ClientIntegratorMatchingAndDelivery#a3b2c"/>
+        <link type="objective" ref="story/ClientIntegratorMatchingAndDelivery#a3d4e"/>
+        <link type="objective" ref="story/ClientIntegratorMatchingAndDelivery#a3f6g"/>
+        <link type="objective" ref="story/ClientIntegratorMatchingAndDelivery#a3h8j"/>
+        <link type="objective" ref="story/ClientIntegratorMatchingAndDelivery#a3k1m"/>
+        <link type="objective" ref="story/ClientIntegratorMatchingAndDelivery#a3n3p"/>
+    </objective>
+    <objective id="o5c6z" priority="medium">
+        <text>Host public community discussion spaces alongside a dedicated developer-only forum where integrators collaborate with AI tools and peers to solve tough implementation problems.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a8v7w"/>
+        <link type="objective" ref="story/IntegratorCommunityAndAttestation#a4b5c"/>
+    </objective>
+    <objective id="o6g8n" priority="high">
+        <text>Establish trustworthy multi-model security and quality attestation for shared components and partner with hosting providers that guarantee strict client data isolation and privacy.</text>
+        <link type="objective" ref="story/AutomationGroupsOperations#a8v7w"/>
+        <link type="objective" ref="story/IntegratorCommunityAndAttestation#a4d7e"/>
+        <link type="objective" ref="story/IntegratorCommunityAndAttestation#a4f9g"/>
+        <link type="objective" ref="story/IntegratorCommunityAndAttestation#a4h2j"/>
+        <link type="objective" ref="story/SandboxEvaluationAndExport#a2h1j"/>
+    </objective>
+    <objective id="o7j3q" priority="medium">
+        <text>Sustain ecosystem operations without high entry barriers through transparent integrator revenue-share contributions, commercial certifications, and sponsor grants.</text>
+        <link type="objective" ref="story/IntegratorCommunityAndAttestation#a4k4m"/>
+        <link type="objective" ref="story/TrainingAndSponsorPrograms#a5f1g"/>
     </objective>
 </business-case>

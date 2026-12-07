@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <process-story title="Automation Groups Operations" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
-    <description>Summary process story for Automation Groups International (automationgroups.org), linking to detailed stories for decentralized cell governance, component stewardship and AI attestation, and sliding-scale member licensing.</description>
-    <activity id="a2k5m" actors="CellOrganizer BoardSteward" detail="story/CellFormationAndGovernance">
-        <action>charters decentralized local and domain cells and coordinates cell governance</action>
+    <description>Summary process story for Automation Groups International (automationgroups.org), linking to detailed stories for visitor discovery and registration, sandbox evaluation and export, client-integrator matching and delivery, integrator community and attestation, and training and sponsor programs.</description>
+    <activity id="a2k5m" actors="Visitor" detail="story/VisitorDiscoveryAndRegistration">
+        <action>reviews AGI mission materials, training pathways, and ecosystem offerings</action>
     </activity>
-    <activity id="a6p8r" actors="Contributor CodeAttestor BoardSteward" detail="story/ComponentStewardshipAndAttestation">
-        <action>proposes, attests, and publishes open-source ERP components</action>
+    <activity id="a4n8p" actors="Client" detail="story/SandboxEvaluationAndExport">
+        <action>evaluates mr-moqui in a time-bounded sandbox and exports the resulting solution</action>
     </activity>
-    <activity id="a9v3t" actors="SmallBusinessMember CellOrganizer DonorSponsor" detail="story/MemberLicensingAndSupport">
-        <action>onboards small-business members, evaluates sliding-scale licensing, and matches support</action>
+    <activity id="a6r3t" actors="Client SystemIntegrator BusinessAnalyst" detail="story/ClientIntegratorMatchingAndDelivery">
+        <action>engages a system integrator and business analyst to deliver and support a production solution</action>
+    </activity>
+    <activity id="a8v7w" actors="SystemIntegrator CodeAttestor" detail="story/IntegratorCommunityAndAttestation">
+        <action>collaborates in developer forums, publishes attested components, and contributes ecosystem support</action>
+    </activity>
+    <activity id="a9y2z" actors="Trainer Sponsor" detail="story/TrainingAndSponsorPrograms">
+        <action>publishes courses and funds regional adoption initiatives</action>
     </activity>
 </process-story>

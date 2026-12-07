@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data-concept title="Party and Engagement" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Data statements for organizations, cells, people, project briefs, production engagements, joint vertical initiatives, and verified client feedback mapped onto Mantle UDM.</description>
+    <statement id="dp24k">
+        <text>Organizations, regional or vertical cells, and people are Mantle Parties (mantle.party.Party) with PartyRole records for Client, ClientUser, BusinessAnalyst, SystemIntegrator, CodeAttestor, HostingProvider, Trainer, Sponsor, and BoardSteward, linked via time-bounded PartyRelationship records.</text>
+        <link type="designs" ref="story/VisitorDiscoveryAndRegistration#a1f7g"/>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3n3p"/>
+    </statement>
+    <statement id="de46m">
+        <text>Client Project Brief, Production Engagement, and Joint Vertical Initiative are Mantle WorkEffort records (mantle.work.effort.WorkEffort) with WorkEffortParty assigning Client, SystemIntegrator, BusinessAnalyst, and ClientUser participants and tracking milestones.</text>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3b2c"/>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3d4e"/>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3f6g"/>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3h8j"/>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3n3p"/>
+    </statement>
+    <statement id="df68p">
+        <text>Verified Client Feedback is linked to a completed Client engagement WorkEffort and the participating SystemIntegrator Party so public integrator ratings trace back to verified engagements.</text>
+        <link type="designs" ref="story/ClientIntegratorMatchingAndDelivery#a3k1m"/>
+    </statement>
+</data-concept>

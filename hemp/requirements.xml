@@ -1,34 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <requirements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
-    <description>Core platform, licensing, attestation, and community portal integration requirements and ideas for the agi component.</description>
-    <requirement id="r3m7k">
-        <text>Reuse Mantle Universal Data Model (mantle.*) entities (Party, PartyRole, PartyRelationship, Agreement, WorkEffort), enumerations, and services before introducing component-specific entities.</text>
-        <link type="requires" ref="story/CellFormationAndGovernance#a3c7w"/>
-        <link type="requires" ref="story/MemberLicensingAndSupport#a4d8e"/>
-        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a8q5p"/>
+    <description>Firm rules, constraints, and open ideas for Automation Groups International (automationgroups.org) in the agi component.</description>
+    <requirement id="r2b7k">
+        <text>Free Sandbox Export Portability: Every evaluation sandbox must allow the Client to export their component code, HEMP artifacts, and configuration data in standard, portable form with zero proprietary lock-in.</text>
+        <link type="requires" ref="story/SandboxEvaluationAndExport#a2f8g"/>
+        <link type="requires" ref="story/SandboxEvaluationAndExport#a2h1j"/>
     </requirement>
-    <requirement id="r6v4p">
-        <text>Evaluate member annual revenue thresholds to grant free altruistic licenses below threshold and sliding-scale cooperative agreements above threshold.</text>
-        <link type="requires" ref="story/MemberLicensingAndSupport#a1b5c"/>
-        <link type="requires" ref="story/MemberLicensingAndSupport#a4d8e"/>
-        <link type="requires" ref="story/MemberLicensingAndSupport#a7g3h"/>
+    <requirement id="r4d9m">
+        <text>Developer-Only Forum Isolation: Troubleshooting and architectural discussions designated as developer-only must remain restricted to verified SystemIntegrator and CodeAttestor participants so practitioners can discuss edge cases candidly.</text>
+        <link type="requires" ref="story/IntegratorCommunityAndAttestation#a4b5c"/>
     </requirement>
-    <requirement id="r9x2n">
-        <text>Record independent multi-model AI code attestation verdicts (model identifiers, commit/artifact digest, security/license findings, verdict status) prior to component release publication.</text>
-        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a8q5p"/>
-        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a3s7r"/>
+    <requirement id="r6f3p">
+        <text>Credible Attestation Over Absolute Guarantees: Component attestations must record specific checks performed, tools and models used, and version hashes—never blanket claims of "100% vulnerability-free" software.</text>
+        <link type="requires" ref="story/IntegratorCommunityAndAttestation#a4f9g"/>
+        <link type="requires" ref="story/IntegratorCommunityAndAttestation#a4h2j"/>
     </requirement>
-    <requirement id="r5t8d">
-        <text>Integrate with mr-pass Forum, Smithy, Shop, and Blog boundaries for public component proposals, release announcements, and member support matching without duplicating portal entities.</text>
-        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a2m4n"/>
-        <link type="requires" ref="story/ComponentStewardshipAndAttestation#a6u9t"/>
-        <link type="requires" ref="story/MemberLicensingAndSupport#a5j9k"/>
+    <requirement id="r8h5t">
+        <text>Hosting Partner Data-Privacy Commitments: Partnered HostingProvider listings must bind the provider to explicit client data isolation and non-training/non-sharing guarantees for client business data and AI prompts.</text>
+        <link type="requires" ref="story/SandboxEvaluationAndExport#a2h1j"/>
+        <link type="requires" ref="story/SandboxEvaluationAndExport#a2n5p"/>
     </requirement>
-    <idea id="i2b5q" status="open">
-        <text>Publish an automated monthly digest of active cell charters, bounties, and attested releases to the mr-pass Blog.</text>
+    <requirement id="r3j8w">
+        <text>Verified Feedback Integrity: Public integrator feedback and ratings must tie back to verified Client engagements.</text>
+        <link type="requires" ref="story/ClientIntegratorMatchingAndDelivery#a3k1m"/>
+    </requirement>
+    <requirement id="r5m2z">
+        <text>Mantle UDM and mr-pass Boundary Discipline: Reuse Mantle UDM entities (Party, PartyRole, PartyRelationship, Agreement, AgreementTerm, WorkEffort, WorkEffortParty) for core cooperative records and mount public portal capabilities (Forum, Smithy, Shop, Blog) via mr-pass without duplicating upstream entities.</text>
+        <link type="requires" ref="story/VisitorDiscoveryAndRegistration#a1f7g"/>
+        <link type="requires" ref="story/ClientIntegratorMatchingAndDelivery#a3f6g"/>
+        <link type="requires" ref="story/IntegratorCommunityAndAttestation#a4d7e"/>
+    </requirement>
+    <idea id="i2c4n" status="open">
+        <text>Altruistic Sliding-Scale Thresholds: Define exact annual revenue thresholds below which small businesses and developing-economy adopters pay zero platform or licensing fees, and the tiered contribution schedule above that ceiling.</text>
     </idea>
-    <idea id="i7h4w" status="open">
-        <text>Provide localized chart-of-accounts and tax-rule starter packs for developing-economy small-business members.</text>
+    <idea id="i4g6q" status="open">
+        <text>Technical-College Certification Standard: Partner with vocational and technical colleges to recognize AGI practitioner certifications as a credentialed trade pathway.</text>
+    </idea>
+    <idea id="i6k8s" status="open">
+        <text>Automated Sandbox Provisioning and AI Assistant Integration: Embed an interactive AI guide inside the portal and sandbox to answer visitor questions and walk Client users through initial HEMP story capture.</text>
+    </idea>
+    <idea id="i8p3v" status="open">
+        <text>Local LLM Deployment Playbooks: Publish standardized hardware and software blueprints for on-premise Ollama and local-inference setups for privacy-sensitive clients.</text>
     </idea>
 </requirements>

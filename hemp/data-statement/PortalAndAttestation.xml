@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data-concept title="Portal and Attestation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Data statements for multi-model component attestation reviews, training credentials, and mr-pass Forum, Smithy, Shop, and Blog system boundaries.</description>
+    <statement id="dt79r">
+        <text>Component Attestation Review is a Mantle WorkEffort (mantle.work.effort.WorkEffort) with WorkEffortParty assigning CodeAttestor and SystemIntegrator, recording specific checks performed, tools and models used, version hashes, remediation findings, and attestation status.</text>
+        <link type="designs" ref="story/IntegratorCommunityAndAttestation#a4f9g"/>
+        <link type="designs" ref="story/IntegratorCommunityAndAttestation#a4h2j"/>
+    </statement>
+    <statement id="dc91t">
+        <text>Training Cohort and Practitioner Credential are Mantle WorkEffort and Party records tracking Trainer modules completed by SystemIntegrator and ClientUser parties.</text>
+        <link type="designs" ref="story/TrainingAndSponsorPrograms#a5b6c"/>
+        <link type="designs" ref="story/TrainingAndSponsorPrograms#a5d8e"/>
+    </statement>
+    <statement id="dm13v">
+        <text>mr-pass Forum (/forum) boundary hosts public Moqui and AGI community categories alongside role-restricted developer-only categories for verified SystemIntegrator and CodeAttestor parties, referenced by external thread ID without duplicating Forum entities in agi.</text>
+        <link type="designs" ref="story/IntegratorCommunityAndAttestation#a4b5c"/>
+    </statement>
+    <statement id="dn25w">
+        <text>mr-pass Smithy (/code) boundary hosts shared AGI component repositories, merge requests, release tags, and CI attestation pipelines, referenced by repository and release ID in attestation WorkEffort records.</text>
+        <link type="designs" ref="story/IntegratorCommunityAndAttestation#a4d7e"/>
+        <link type="designs" ref="story/IntegratorCommunityAndAttestation#a4f9g"/>
+    </statement>
+    <statement id="dp37x">
+        <text>mr-pass Shop and Blog (/shop, /blog) boundaries publish AGI narrative and editorial content, announcement subscriptions, training enrollments, and packaged vertical starter kits without duplicating Mantle UDM Party or Agreement records.</text>
+        <link type="designs" ref="story/VisitorDiscoveryAndRegistration#a1b3c"/>
+        <link type="designs" ref="story/VisitorDiscoveryAndRegistration#a1h9j"/>
+        <link type="designs" ref="story/TrainingAndSponsorPrograms#a5b6c"/>
+    </statement>
+</data-concept>

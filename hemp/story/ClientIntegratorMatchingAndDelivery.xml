@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Client Integrator Matching and Delivery" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Detailed process story for publishing client project briefs, evaluating integrator proposals, delivering production mr-moqui solutions, coordinating shared vertical initiatives, and recording verified post-launch feedback.</description>
+    <activity id="a3b2c" actors="Client">
+        <action>publishes a project brief specifying industry vertical, desired timeline, hosting preference, and support needs</action>
+    </activity>
+    <activity id="a3d4e" actors="SystemIntegrator">
+        <action>reviews open project briefs, inspects peer feedback profiles, and records a solution and support proposal</action>
+    </activity>
+    <activity id="a3f6g" actors="Client">
+        <action>selects a system integrator and records engagement milestones covering workflow analysis, customization, security hardening, and staff training</action>
+    </activity>
+    <alternate after="a3f6g">
+        <activity id="a3n3p" actors="SystemIntegrator Client">
+            <condition>If multiple client organizations in the same industry vertical share non-competitive requirements</condition>
+            <action>coordinates a joint component initiative so participants split development costs while keeping proprietary data and workflows isolated</action>
+        </activity>
+    </alternate>
+    <activity id="a3h8j" actors="BusinessAnalyst SystemIntegrator ClientUser">
+        <action>captures process stories, configures mr-moqui components, and trains client end users</action>
+    </activity>
+    <activity id="a3k1m" actors="Client">
+        <action>records post-launch feedback evaluating the system integrator's responsiveness, domain fit, and delivery quality</action>
+    </activity>
+</process-story>

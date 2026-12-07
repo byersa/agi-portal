@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Integrator Community and Attestation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Detailed process story for developer-only forum collaboration, reusable component publication, multi-model security and quality attestation, defect remediation, and cooperative revenue contribution reporting.</description>
+    <activity id="a4b5c" actors="SystemIntegrator">
+        <action>posts technical questions, architectural patterns, and troubleshooting findings in the developer-only forum</action>
+    </activity>
+    <activity id="a4d7e" actors="SystemIntegrator">
+        <action>publishes a reusable ERP component or vertical template for community review</action>
+    </activity>
+    <activity id="a4f9g" actors="CodeAttestor">
+        <condition>When a component release is ready for attestation</condition>
+        <action>executes multi-model security, privacy, and maintainability reviews and records an attestation report on the release</action>
+    </activity>
+    <alternate after="a4f9g">
+        <activity id="a4h2j" actors="CodeAttestor SystemIntegrator">
+            <condition>If multi-model review identifies a security or data-leakage defect</condition>
+            <action>flags the release as unattested and records remediation findings for the integrator</action>
+        </activity>
+    </alternate>
+    <activity id="a4k4m" actors="SystemIntegrator">
+        <action>reports commercial ecosystem revenue and remits agreed cooperative support contributions</action>
+    </activity>
+</process-story>

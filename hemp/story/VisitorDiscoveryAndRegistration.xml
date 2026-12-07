@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Visitor Discovery and Registration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Detailed process story for prospective users, developers, and organizations exploring AGI's mission, querying program guidance, and registering their role and interests.</description>
+    <activity id="a1b3c" actors="Visitor">
+        <action>reviews narrative and video explanations of AGI's mission and mr-moqui capabilities</action>
+    </activity>
+    <activity id="a1d5e" actors="Visitor">
+        <action>queries an AI assistant regarding AGI programs, licensing, training, and adoption paths</action>
+    </activity>
+    <activity id="a1f7g" actors="Visitor">
+        <action>registers as a prospective client, system integrator, trainer, hosting provider, or sponsor and records areas of interest and notification preferences</action>
+    </activity>
+    <alternate after="a1f7g">
+        <activity id="a1h9j" actors="Visitor">
+            <condition>If the visitor requests updates without creating a full profile</condition>
+            <action>records a contact address and topic preferences for announcements</action>
+        </activity>
+    </alternate>
+</process-story>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process-story title="Training and Sponsor Programs" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/mr-hemp.xsd">
+    <description>Detailed process story for publishing tiered mr-moqui and HEMP training curricula, earning practitioner credentials, and establishing regional or vertical sponsor adoption grants.</description>
+    <activity id="a5b6c" actors="Trainer">
+        <action>publishes introductory and advanced mr-moqui and HEMP training modules</action>
+    </activity>
+    <activity id="a5d8e" actors="SystemIntegrator ClientUser">
+        <action>completes training modules and earns practitioner credentials</action>
+    </activity>
+    <activity id="a5f1g" actors="Sponsor">
+        <action>establishes a regional or vertical adoption grant subsidizing training or initial onboarding costs for qualifying businesses</action>
+    </activity>
+</process-story>
